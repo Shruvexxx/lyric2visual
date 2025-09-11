@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
+outputs/
+.streamlit/
+hello_streamlit.py

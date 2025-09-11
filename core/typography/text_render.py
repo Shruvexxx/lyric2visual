@@ -1,0 +1,6 @@
+# core/typography/text_render.py  (change only the _load_font return type)
+from PIL import Image, ImageDraw, ImageFont
+from typing import Union
+...
+def _load_font(preferred_path: Optional[str], size: int) -> Union[ImageFont.FreeTypeFont, ImageFont.ImageFont]:
+    ...
